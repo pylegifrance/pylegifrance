@@ -18,7 +18,11 @@ sidebar:
 ```bash
 uv add pylegifrance
 ```
+ou 
 
+```bash
+pip install pylegifrance
+```
 ## 3. Premier script
 
 ```python
